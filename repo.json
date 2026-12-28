@@ -1,0 +1,29 @@
+[
+  {
+    "Author": "Kaede",
+    "Name": "Third Eye",
+    "InternalName": "TruePov",
+    "Punchline": "First person from your character's real eyes, plus drones, cameras and shared channels.",
+    "Description": "Puts the first person camera at your character's eyes, hides only the head so you never see inside your face, keeps your body visible, and makes your eyes follow where you look. Left-drag can turn your body like right-drag. Includes a free camera, drones and other cameras in their own windows, and channels to share them with friends. Formerly True POV. Type /thirdeye to open the settings.",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "camera",
+      "first person",
+      "fov",
+      "immersion"
+    ],
+    "CategoryTags": [
+      "utility"
+    ],
+    "AssemblyVersion": "0.25.2.0",
+    "DalamudApiLevel": 15,
+    "RepoUrl": "https://github.com/CafeKaede/third-eye",
+    "IconUrl": "https://raw.githubusercontent.com/CafeKaede/third-eye/main/icon.png",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/CafeKaede/third-eye/main/TruePov.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/CafeKaede/third-eye/main/TruePov.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/CafeKaede/third-eye/main/TruePov.zip",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "LastUpdate": 1798425837
+  }
+]
