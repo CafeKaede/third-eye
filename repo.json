@@ -15,7 +15,7 @@
     "CategoryTags": [
       "utility"
     ],
-    "AssemblyVersion": "0.31.0.0",
+    "AssemblyVersion": "0.32.0.0",
     "DalamudApiLevel": 15,
     "RepoUrl": "https://github.com/CafeKaede/third-eye",
     "IconUrl": "https://raw.githubusercontent.com/CafeKaede/third-eye/main/icon.png",
@@ -24,7 +24,7 @@
     "DownloadLinkTesting": "https://raw.githubusercontent.com/CafeKaede/third-eye/main/TruePov.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1798442711,
-    "Changelog": "- One window for all cameras, yours and friends', which you can minimize. Any camera can be split off into its own window.\n- Remote for viewers: point at a friend's camera window to zoom in, or ask for Main focus to get a smoother picture. The person sharing decides.\n- Shared cameras show how many people are watching.\n- A stream that nobody watches for 5 minutes ends by itself. You can turn this off.\n- New option, off at first: closing a camera's window deletes the camera.\n- Esc stops the free camera. You can turn this off.\n- Fixed: after a crash or a lost connection, someone could stay listed as live or show up twice in the channel."
+    "LastUpdate": 1798445524,
+    "Changelog": "- Camera windows work like browser windows: minimize, full screen, close, and any size you like. Yours, friends' streams and the window with all cameras.\n- Each picture in the window with all cameras has its own full screen button.\n- Esc leaves full screen while the mouse is on the picture.\n- The remote also opens beside windows that you dragged out of the game onto another monitor.\n- Fixed: in the window with all cameras, the remote no longer covers another camera's picture. It opens beside the window and shows the camera's name."
   }
 ]
