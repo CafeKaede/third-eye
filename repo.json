@@ -15,7 +15,7 @@
     "CategoryTags": [
       "utility"
     ],
-    "AssemblyVersion": "0.25.2.0",
+    "AssemblyVersion": "0.27.3.0",
     "DalamudApiLevel": 15,
     "RepoUrl": "https://github.com/CafeKaede/third-eye",
     "IconUrl": "https://raw.githubusercontent.com/CafeKaede/third-eye/main/icon.png",
@@ -24,6 +24,7 @@
     "DownloadLinkTesting": "https://raw.githubusercontent.com/CafeKaede/third-eye/main/TruePov.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1798425837
+    "LastUpdate": 1798431997,
+    "Changelog": "- First person works in group pose: zoom all the way in, or /thirdeye pose.\n- Select another actor in group pose to see through their eyes.\n- Cameras, drones and shared cameras keep running in group pose.\n- Photos with the game's screenshot key wait until your own view is back.\n- Hide each camera's icon on its own (eye button on the Cameras page).\n- Ctrl + scroll goes through any dropdown."
   }
 ]

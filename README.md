@@ -2,7 +2,7 @@
 
 <img src="icon.png" width="120" alt="Third Eye logo">
 
-A camera plugin for FINAL FANTASY XIV. See through your character's eyes, fly a free camera, and open drones, selfie sticks and head cameras in their own windows.
+A camera plugin for FINAL FANTASY XIV. See through your character's eyes, fly a free camera, and open drones, selfie sticks and head cameras in their own windows. It all works in group pose too, apart from the free camera.
 
 ## Install
 
