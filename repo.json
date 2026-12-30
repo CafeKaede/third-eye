@@ -15,7 +15,7 @@
     "CategoryTags": [
       "utility"
     ],
-    "AssemblyVersion": "0.47.3.0",
+    "AssemblyVersion": "0.49.1.0",
     "DalamudApiLevel": 15,
     "RepoUrl": "https://github.com/CafeKaede/third-eye",
     "IconUrl": "https://raw.githubusercontent.com/CafeKaede/third-eye/main/icon.png",
@@ -24,7 +24,7 @@
     "DownloadLinkTesting": "https://raw.githubusercontent.com/CafeKaede/third-eye/main/TruePov.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1798611713,
-    "Changelog": "- Fixed: going into first person jumped instead of playing Smooth or F1 Cam, and Emotes move my view did nothing, for players who hadn't used a camera or the free camera since starting the game."
+    "LastUpdate": 1798626029,
+    "Changelog": "- Not working? At the bottom left of the settings, on every page. Third Eye looks at what is going on and tells you why something does nothing right now, often with a button that puts it right.\n- A short guide for new players: into first person, how it should feel, and a first camera. It opens once after installing. Under Help > Show the guide, or /thirdeye guide, you can see it any time.\n- Third Eye notices when another plugin turns your character's eyes and head, such as Always Face Camera in HaselTweaks. The check is under Help > Other plugins, with the others.\n- Camera sets, on the Cameras page: save all your cameras under a name, such as Venue stage, and open them again with one click or with /thirdeye camset and the name. Places, settings, overlays and flight paths come back.\n- Flight paths for the Drone Cam: fly somewhere, add a point, fly on and add the next. Then the drone glides smoothly through all of them by itself. It can stop at the end, start over or fly back and forth, keep looking at you, and start together with a recording. While you set it up, you see the path in the world.\n- Three more overlays for your cameras: Cinema bars, Old camcorder and Phone. They fit every aspect ratio and go into recordings like the others.\n- A new Drone Cam is yours to fly right away, without a click on its picture first. Esc lets go of it, as in the free camera.\n- A key of your own choice adds a flight path point while you fly the drone, without the menu. Under Flight path in its settings, none at first."
   }
 ]
