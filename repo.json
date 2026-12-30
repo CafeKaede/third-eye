@@ -15,7 +15,7 @@
     "CategoryTags": [
       "utility"
     ],
-    "AssemblyVersion": "0.50.0.0",
+    "AssemblyVersion": "0.51.0.0",
     "DalamudApiLevel": 15,
     "RepoUrl": "https://github.com/CafeKaede/third-eye",
     "IconUrl": "https://raw.githubusercontent.com/CafeKaede/third-eye/main/icon.png",
@@ -24,7 +24,7 @@
     "DownloadLinkTesting": "https://raw.githubusercontent.com/CafeKaede/third-eye/main/TruePov.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1798648755,
-    "Changelog": "- New camera: Mount Cam. It sits on the back of the mount you ride, a little higher than you, and looks ahead through a fisheye lens. It finds the back of each mount by itself, and climbs and leans with it. Add it on the Cameras page.\n- Fisheye for every camera, under Zoom, fisheye and filter. Recordings and friends get it too.\n- Fixed: a camera set could lose its cameras. After taking all cameras off the list, Save changes still offered to save the empty list over the set. Now a set can only be changed while it is open and has at least one of its cameras in your list, and never to nothing.\n- Save changes asks first when it would take cameras out of a set, and names them.\n- The guide just asks you to go into first person, however you do that."
+    "LastUpdate": 1798670755,
+    "Changelog": "- New under Add a camera: My view. It records what you see yourself, such as the F1 Cam move into first person or a flight with the free camera. It is smooth without Main focus, and a recording can switch between it and your cameras. With My view open, the Swap main focus key also stops at your normal view.\n- Hide HUD while recording, on at first: the game's HUD, chat included, goes away while My view is recorded and comes back afterwards. My view can't be shared with friends.\n- New part under View > Parts of Third Eye: F1, off at first. It is for the RB22 mount mod: the car steers in bends, can stay flat in them instead of leaning, and can glide over raised edges. Your character can hold the steering wheel with her legs stretched out. Only you see it."
   }
 ]
