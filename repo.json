@@ -15,7 +15,7 @@
     "CategoryTags": [
       "utility"
     ],
-    "AssemblyVersion": "0.47.2.0",
+    "AssemblyVersion": "0.47.3.0",
     "DalamudApiLevel": 15,
     "RepoUrl": "https://github.com/CafeKaede/third-eye",
     "IconUrl": "https://raw.githubusercontent.com/CafeKaede/third-eye/main/icon.png",
@@ -24,7 +24,7 @@
     "DownloadLinkTesting": "https://raw.githubusercontent.com/CafeKaede/third-eye/main/TruePov.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1798600317,
-    "Changelog": "- MP4 recordings have the sound of the game now. Only the game: no microphone, no voice chat, no other programs. Needs Windows 11. Game sound on the Recording page switches it off.\n- Every camera has an Aspect ratio: 16:9, 21:9, 4:3, 1:1, 4:5 or 9:16 for phones. Its window, its recordings and what friends see follow it.\n- The remote is inside the camera's picture now, small and see-through, and goes away when the mouse rests. At the top are the camera's values, like in the display of a real camera. Transparency for both is under Settings for all cameras.\n- Camera overlays, on the Cameras page: a viewfinder with corner brackets and thirds, or an image of your own. Each camera has its own choice and transparency. Friends don't see them. Off at first.\n- Show overlays in recordings puts them into your MP4s and GIFs too. Off at first.\n- Record through my main view, on Home: while you record, the camera gets your whole screen, for the smoothest result. Esc or Stop brings your view back, and so does combat. Off at first.\n- Experimental: Switch cameras while recording, on Home. Your Swap main focus key moves the recording to the next open camera, with a short black-out in between, all in one file. A camera with another aspect ratio stands in it with black bars. Off at first.\n- Third Eye tells you when another plugin keeps changing what it sets, or when it is on twice. Details and a Check again button are under Help > Other plugins.\n- The Eye position sliders say so when they do little because your character has a hand near the face."
+    "LastUpdate": 1798611713,
+    "Changelog": "- Fixed: going into first person jumped instead of playing Smooth or F1 Cam, and Emotes move my view did nothing, for players who hadn't used a camera or the free camera since starting the game."
   }
 ]
