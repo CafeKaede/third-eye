@@ -26,5 +26,34 @@
     "IsTestingExclusive": false,
     "LastUpdate": 1798670755,
     "Changelog": "- New under Add a camera: My view. It records what you see yourself, such as the F1 Cam move into first person or a flight with the free camera. It is smooth without Main focus, and a recording can switch between it and your cameras. With My view open, the Swap main focus key also stops at your normal view.\n- Hide HUD while recording, on at first: the game's HUD, chat included, goes away while My view is recorded and comes back afterwards. My view can't be shared with friends.\n- New part under View > Parts of Third Eye: F1, off at first. It is for the RB22 mount mod: the car steers in bends, can stay flat in them instead of leaning, and can glide over raised edges. Your character can hold the steering wheel with her legs stretched out. Only you see it."
+  },
+  {
+    "Author": "Kaede",
+    "Name": "Tabletop GP",
+    "InternalName": "TabletopGP",
+    "Punchline": "Race a tiny F1 car around a track on the table.",
+    "Description": "Three cars, the RB22, the Mercedes W17 and the Ferrari SF-26, on the Silverstone circuit. Needs Penumbra. Everything is only on your own screen, your character never moves for the game.\n\nOpen it with /gp.\n\nCar models based on \"2026 Redbull RB22\", \"2026 Mercedes W17\" and \"2026 Ferrari SF-26\" by Dave Love (Sketchfab, Tyler_Dave), CC-BY 4.0. Track based on \"Silverstone Circuit 2024 layout\" by the same author, CC-BY 4.0.",
+    "ApplicableVersion": "any",
+    "AssemblyVersion": "0.7.0.0",
+    "DalamudApiLevel": 15,
+    "Tags": [
+      "racing",
+      "rb22",
+      "w17",
+      "sf26",
+      "fun"
+    ],
+    "RepoUrl": "https://github.com/CafeKaede/Tabletop-GP",
+    "IconUrl": "https://raw.githubusercontent.com/CafeKaede/Tabletop-GP/main/icon.png",
+    "CategoryTags": [
+      "fun"
+    ],
+    "Changelog": "- First release. Race a tiny F1 car around Silverstone on a table, only on your own screen. Open it with /gp. Needs Penumbra.\n- Three cars: RB22, Mercedes W17 and Ferrari SF-26. Switch any time, even in the middle of a lap.\n- Your character sits in the car with their hands on the wheel. First person, from behind, or 18 cameras around the track.\n- Space brakes, E opens the wings on the green parts of the map, V switches the view. Controllers work too.\n- Lap times, speed, gear and map on the screen, engine sound, and Watch a lap, where the car drives by itself.",
+    "DownloadLinkInstall": "https://github.com/CafeKaede/Tabletop-GP/releases/download/v0.7.0/TabletopGP.zip",
+    "DownloadLinkUpdate": "https://github.com/CafeKaede/Tabletop-GP/releases/download/v0.7.0/TabletopGP.zip",
+    "DownloadLinkTesting": "https://github.com/CafeKaede/Tabletop-GP/releases/download/v0.7.0/TabletopGP.zip",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "LastUpdate": 1798715504
   }
 ]
