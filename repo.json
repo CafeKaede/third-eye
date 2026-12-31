@@ -15,7 +15,7 @@
     "CategoryTags": [
       "utility"
     ],
-    "AssemblyVersion": "0.51.0.0",
+    "AssemblyVersion": "0.52.0.0",
     "DalamudApiLevel": 15,
     "RepoUrl": "https://github.com/CafeKaede/third-eye",
     "IconUrl": "https://raw.githubusercontent.com/CafeKaede/third-eye/main/icon.png",
@@ -24,8 +24,8 @@
     "DownloadLinkTesting": "https://raw.githubusercontent.com/CafeKaede/third-eye/main/TruePov.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1798670755,
-    "Changelog": "- New under Add a camera: My view. It records what you see yourself, such as the F1 Cam move into first person or a flight with the free camera. It is smooth without Main focus, and a recording can switch between it and your cameras. With My view open, the Swap main focus key also stops at your normal view.\n- Hide HUD while recording, on at first: the game's HUD, chat included, goes away while My view is recorded and comes back afterwards. My view can't be shared with friends.\n- New part under View > Parts of Third Eye: F1, off at first. It is for the RB22 mount mod: the car steers in bends, can stay flat in them instead of leaning, and can glide over raised edges. Your character can hold the steering wheel with her legs stretched out. Only you see it."
+    "LastUpdate": 1798716138,
+    "Changelog": "- Racing display in recordings: record My view while you drive in Tabletop GP, and its speed, gear, times and map are in the video too. Other plugin windows stay out of it. You find it on the F1 page once Tabletop GP is on. Off at first, and the F1 part has to be on (View > Parts of Third Eye)."
   },
   {
     "Author": "Kaede",
