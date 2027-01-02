@@ -15,7 +15,7 @@
     "CategoryTags": [
       "utility"
     ],
-    "AssemblyVersion": "0.52.3.0",
+    "AssemblyVersion": "0.52.4.0",
     "DalamudApiLevel": 15,
     "RepoUrl": "https://github.com/CafeKaede/third-eye",
     "IconUrl": "https://raw.githubusercontent.com/CafeKaede/third-eye/main/icon.png",
@@ -24,8 +24,8 @@
     "DownloadLinkTesting": "https://raw.githubusercontent.com/CafeKaede/third-eye/main/TruePov.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1798886513,
-    "Changelog": "- Recordings through your main view now show effects from other plugins in the right place, such as the water in a hot tub. Before, they stayed where your own view had them and covered the wrong part of the video. On from the start: Home > Recording > Props and effects fit the camera. Camera windows still show such effects where your own view has them."
+    "LastUpdate": 1798899434,
+    "Changelog": "- Cameras start without an overlay now. Switch on Camera overlays on the Cameras page and pick one for each camera: Viewfinder, Cinema bars, Old camcorder, Phone or an image of your own. If you already use overlays, yours stay as they are.\n- The overlay that was called Default is called Viewfinder now."
   },
   {
     "Author": "Kaede",
